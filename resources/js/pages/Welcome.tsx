@@ -9,7 +9,7 @@ interface Props {
 export default function Welcome({ laravelVersion }: Props) {
     return (
         <>
-            <Head title="Laravel" />
+            <Head title="LaraKube Cloud test" />
 
             <div className="flex min-h-screen flex-col items-center bg-[#FDFDFC] p-6 text-[#1b1b18] lg:justify-center lg:p-8 dark:bg-[#0a0a0a]">
                 <div className="flex w-full items-center justify-center opacity-100 transition-opacity duration-750 lg:grow starting:opacity-0">
@@ -17,10 +17,10 @@ export default function Welcome({ laravelVersion }: Props) {
                         <div className="relative z-10 flex-1 rounded-br-lg rounded-bl-lg bg-white p-6 pb-6 text-[13px] leading-[20px] shadow-[inset_0px_0px_0px_1px_rgba(26,26,0,0.16)] lg:rounded-tl-lg lg:rounded-br-none lg:px-20 lg:pt-14 lg:pb-10 dark:bg-[#161615] dark:text-[#EDEDEC] dark:shadow-[inset_0px_0px_0px_1px_#fffaed2d]">
                             <LaravelWordmark className="mb-6 h-[18px] w-auto text-zinc-900 dark:text-[#EDEDEC]" />
 
-                            <h1 className="mb-1 font-medium">Let&apos;s get started</h1>
+                            <h1 className="mb-1 font-medium">LaraKube Cloud test app</h1>
                             <p className="mb-2 text-[#706f6c] dark:text-[#A1A09A]">
-                                With so many options available to you,
-                                <br /> we suggest you start with the following:
+                                This is a Laravel Rust project, created to test
+                                <br /> community apps on LaraKube Cloud.
                             </p>
 
                             <ul className="mb-4 flex flex-col lg:mb-6">
