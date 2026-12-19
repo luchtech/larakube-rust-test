@@ -60,6 +60,19 @@
             "gitRemote": null,
             "ciPlatform": null,
             "teaLogin": null
+        },
+        "publish": {
+            "excludeFeatures": [],
+            "registry": {
+                "provider": "ghcr",
+                "image": "luchtech/larakube-rust-test",
+                "host": null
+            },
+            "resources": [],
+            "replicas": [],
+            "release": {
+                "branch": "main"
+            }
         }
     },
     "githubActions": true,
